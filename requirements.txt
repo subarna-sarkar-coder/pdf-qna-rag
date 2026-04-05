@@ -1,0 +1,13 @@
+streamlit
+langchain
+langchain_community
+langchain_core
+pypdf
+sentence-transformers
+pinecone
+python_dotenv
+langchain-groq
+langchain_huggingface
+torchvision
+torch
+pinecone-text
